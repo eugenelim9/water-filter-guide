@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eugenelim9.github.io/water-filter-guide/sitemap.xml

@@ -1,0 +1,65 @@
+{
+  "ispring": {
+    "name": "iSpring RCC7AK",
+    "plain_url": "https://www.ispringwatersystems.com/product/ispring-6-stage-reverse-osmosis-under-sink-water-filter-system-with-alkaline-remineralization-filter/",
+    "affiliate_url": null,
+    "program": "TODO: apply, see ../APPLY-LIST.md",
+    "status": "TODO"
+  },
+  "apec": {
+    "name": "APEC ROES-50",
+    "plain_url": "https://www.apecwater.com/products/roes-50",
+    "affiliate_url": null,
+    "program": "TODO: apply, see ../APPLY-LIST.md",
+    "status": "TODO"
+  },
+  "waterdrop": {
+    "name": "Waterdrop G3P600",
+    "plain_url": "https://www.waterdropfilter.com/products/remineralization-ro-system-g3p600",
+    "affiliate_url": null,
+    "program": "TODO: apply, see ../APPLY-LIST.md",
+    "status": "TODO"
+  },
+  "frizz": {
+    "name": "Frizzlife PD600-TAM3",
+    "plain_url": "https://www.frizzlife.com/products/pd600tam3",
+    "affiliate_url": null,
+    "program": "TODO: apply, see ../APPLY-LIST.md",
+    "status": "TODO"
+  },
+  "homemaster": {
+    "name": "Home Master TMAFC-ERP",
+    "plain_url": "https://www.homemasterfilters.com/undersink.html",
+    "affiliate_url": null,
+    "program": "TODO: apply, see ../APPLY-LIST.md",
+    "status": "TODO"
+  },
+  "aquatru": {
+    "name": "AquaTru Classic",
+    "plain_url": "https://aquatru.com/products/countertop-reverse-osmosis-water-purifier",
+    "affiliate_url": null,
+    "program": "TODO: apply, see ../APPLY-LIST.md",
+    "status": "TODO"
+  },
+  "springwell": {
+    "name": "SpringWell CF1",
+    "plain_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+    "affiliate_url": null,
+    "program": "TODO: apply, see ../APPLY-LIST.md",
+    "status": "TODO"
+  },
+  "eq600": {
+    "name": "Aquasana Rhino EQ-600",
+    "plain_url": "https://www.aquasana.com/",
+    "affiliate_url": null,
+    "program": "TODO: apply, see ../APPLY-LIST.md",
+    "status": "TODO"
+  },
+  "wgb32b": {
+    "name": "iSpring WGB32B",
+    "plain_url": "https://www.ispringwatersystems.com/",
+    "affiliate_url": null,
+    "program": "TODO: apply, see ../APPLY-LIST.md",
+    "status": "TODO"
+  }
+}
